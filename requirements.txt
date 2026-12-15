@@ -1,0 +1,10 @@
+tensorflow
+pillow
+pillow-heif
+numpy
+pandas
+matplotlib
+opencv-python-headless
+scikit-learn
+scikit-image
+lime
