@@ -6,8 +6,9 @@
 
 # Fichiers à suivre (ajouter au fur et à mesure)
 !.gitignore
-!requirements.txt
+!/requirements.txt
 !notebooks/*.ipynb
 !model/*.keras
-!pretraitement.py
-!predire.py
+!/pretraitement.py
+!/predire.py
+!/api.py

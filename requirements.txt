@@ -8,3 +8,6 @@ opencv-python-headless
 scikit-learn
 scikit-image
 lime
+fastapi
+uvicorn
+python-multipart
