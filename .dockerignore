@@ -1,0 +1,12 @@
+# Tout ignorer par défaut
+*
+
+# Fichiers copiés dans l'image
+!requirements-app.txt
+!pretraitement.py
+!predire.py
+!api.py
+!app.py
+!demarrer.sh
+!model/mobilenetv3large.keras
+!.streamlit/config.toml

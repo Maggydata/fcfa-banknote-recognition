@@ -4,9 +4,10 @@
 # Pour autoriser le parcours des dossiers
 !*/
 
-# Fichiers à suivre (ajouter au fur et à mesure)
+# Fichiers à suivre
 !.gitignore
 !/requirements.txt
+
 !notebooks/*.ipynb
 !model/*.keras
 !/pretraitement.py
@@ -14,3 +15,12 @@
 !/api.py
 !/app.py
 !/.streamlit/config.toml
+
+!/demarrer.sh
+!/requirements-app.txt
+!/Dockerfile
+!/.dockerignore
+!/.github/workflows/*.yml
+
+!/README.md
+!/LICENSE
