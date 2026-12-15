@@ -50,7 +50,6 @@ Avec 20 photos de validation, une photo vaut 5 points : l'écart entre les modè
 | 10000 | 0,800 | 0,800 | 0,800 | 10 |
 | **Moyenne** | **0,869** | **0,860** | **0,858** | **50** |
 
-![Matrice de confusion](resultats/matrice_de_confusion.png)
 
 Le 1 000 F est le billet le moins bien reconnu (3 erreurs sur 10). Les 7 erreurs sont : 1000→2000 (×2), 1000→10000, 2000→500, 5000→10000 et 10000→5000 (×2).
 
@@ -64,9 +63,6 @@ LIME montre les zones de la photo qui ont pesé dans la décision (vert : pour l
 | 2 000 → 500 | 0,92 | Le modèle s'appuie sur la nappe rayée, un fond présent dans les photos de 500 F. |
 | 10 000 → 5 000 | 0,93 | Une partie de la décision vient du tissu autour du billet, pas seulement du billet. |
 
-![Erreur 1000](resultats/erreur_explique_1000f.png)
-![Erreur 2000](resultats/erreur_explique_2000f.png)
-![Erreur 10000](resultats/erreur_explique_10000f.png)
 
 ## 4. Choix du seuil de confiance
 
