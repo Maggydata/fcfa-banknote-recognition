@@ -9,3 +9,5 @@
 !requirements.txt
 !notebooks/*.ipynb
 !model/*.keras
+!pretraitement.py
+!predire.py
