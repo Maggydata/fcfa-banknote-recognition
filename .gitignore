@@ -12,3 +12,5 @@
 !/pretraitement.py
 !/predire.py
 !/api.py
+!/app.py
+!/.streamlit/config.toml
