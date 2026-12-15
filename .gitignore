@@ -1,0 +1,11 @@
+# Tout ignorer par défaut
+*
+
+# Pour autoriser le parcours des dossiers
+!*/
+
+# Fichiers à suivre (ajouter au fur et à mesure)
+!.gitignore
+!requirements.txt
+!notebooks/*.ipynb
+!model/*.keras
