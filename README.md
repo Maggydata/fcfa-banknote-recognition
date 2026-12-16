@@ -11,7 +11,7 @@ Une photo dont la confiance est inférieure au seuil est rejetée.
 L'image est publiée sur GitHub Container Registry (amd64 et arm64, donc aussi les Mac Apple Silicon).
 
 ```bash
-docker run --rm -p 8501:8501 ghcr.io/maggydata/fcfa-banknote-recognition:latest
+docker run --rm --pull always -p 8501:8501 ghcr.io/maggydata/fcfa-banknote-recognition:latest
 ```
 
 Puis ouvrir http://localhost:8501 et envoyer une photo de billet (jpg, jpeg, png ou heic).

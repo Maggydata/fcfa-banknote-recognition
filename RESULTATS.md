@@ -22,18 +22,20 @@
 
 ## 2. Modèles comparés
 
-| Modèle | Validation (précision) | Perte de validation |
-|---|---|---|
-| CNN maison (4 blocs, entraîné de zéro) | 0,85 | ~0,45 |
-| EfficientNetB0 (pré-entraîné) | 0,75 | 0,76 |
-| **MobileNetV3-Large (étape 2)** | **0,90–0,95** | **~0,2** |
+| Modèle | Précision (validation) | Perte (validation) | Paramètres (M) | Taille (Mo) | ms / image |
+|---|---|---|---|---|---|
+| CNN maison (4 blocs, entraîné de zéro) | 0,85 | 0,459 | 0,39 | 4,8 | 86,2 |
+| EfficientNetV2B0 (étape 2) | 0,90 | 0,217 | 5,93 | 43,0 | 92,3 |
+| **MobileNetV3-Large (étape 2)** | **0,95** | **0,241** | **3,00** | **25,4** | **88,9** |
 
-MobileNetV3-Large a été entraîné en deux étapes : d'abord la nouvelle tête seule, puis un fine-tuning des 30 dernières couches avec un taux d'apprentissage très faible.
+
+MobileNetV3-Large et EfficientNetV2B0 ont été entraînés en deux étapes : d'abord la nouvelle tête seule, puis un fine-tuning des dernières couches (30 pour MobileNet, 60 pour EfficientNet) avec un taux d'apprentissage faible (1e-5 pour MobileNet, 1e-4 pour EfficientNet).
 
 **Modèle retenu : MobileNetV3-Large**, parce que :
-- il a la meilleure précision et la perte la plus basse en validation ;
+- il a la meilleure précision en validation (0,95, soit une seule erreur sur 20) ;
+- sa perte (0,241) est presque aussi basse que celle d'EfficientNetV2B0 (0,217), avec deux fois moins de paramètres et un fichier presque deux fois plus léger ;
 - il est pré-entraîné sur ImageNet : avec seulement 80 photos d'entraînement, il a moins à apprendre que le CNN maison ;
-- il est léger (3 millions de paramètres) et rapide, donc adapté à une application.
+- les trois modèles ont une vitesse proche (86 à 92 ms par image) : la vitesse ne les départage pas. Le CNN maison est le plus petit, mais nettement moins précis.
 
 Avec 20 photos de validation, une photo vaut 5 points : l'écart entre les modèles reste indicatif.
 
@@ -76,7 +78,7 @@ LIME montre que le modèle s'appuie en partie sur le fond (nappe, tissu). Pour l
 | | Sans recadrage | **Avec recadrage** |
 |---|---|---|
 | Bonnes réponses (sans seuil) | 86 % (43/50) | **90 % (45/50)** |
-| Perte sur le test | – | 0,227 |
+| Perte sur le test | 0.4325 | 0,227 |
 | Erreurs | 7 | **5** |
 | Bonnes réponses sur les photos acceptées (seuil 0,6) | 90 % | **93 %** |
 | Photos rejetées (seuil 0,6) | 18 % (9/50) | **10 % (5/50)** |
