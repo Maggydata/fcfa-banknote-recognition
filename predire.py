@@ -11,7 +11,7 @@ from pretraitement import preparer, image_vers_batch
 
 CLASSES = ["500", "1000", "2000", "5000", "10000"]   
 SEUIL = 0.6                                         
-CHEMIN_MODELE = Path(__file__).parent / "model" / "mobilenetv3large.keras"
+CHEMIN_MODELE = Path(__file__).parent / "model" / "mobilenetv3large_v2.keras"
 
 
 def predire(chemin_photo, modele):

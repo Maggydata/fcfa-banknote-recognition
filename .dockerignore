@@ -8,5 +8,5 @@
 !api.py
 !app.py
 !demarrer.sh
-!model/mobilenetv3large.keras
+!model/mobilenetv3large_v2.keras
 !.streamlit/config.toml
